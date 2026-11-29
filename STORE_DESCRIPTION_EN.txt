@@ -1,0 +1,42 @@
+EazyMarkdown is a local-first, card-based Markdown editor for Windows. It turns writing into arranging cards: drag text, icon, mind map, code, checklist and divider blocks onto the canvas, change position and font size, and the app turns the layout into clean Markdown while rendering a live WebView2 preview.
+
+Use it for notes, product plans, article outlines, teaching material, idea fragments and a lightweight knowledge base. Canvas content stays in local memory; there is no account, no telemetry and no cloud upload.
+
+FROM LAYOUT TO MARKDOWN
+• Text at 28 px or larger becomes an H1
+• Text at 22–27 px becomes an H2
+• Text indented more than 40 px becomes a blockquote
+• Icon blocks become quote blocks with an icon and caption
+• Mind maps become nested lists and render as a tree
+• Code blocks become fenced code with a language tag
+• Checklists become GitHub task lists
+• Divider blocks output ---
+
+MORE THAN A TEXT BOX
+• Six block types: text, icon, mind map, code, checklist and divider
+• Mind map tree editing with node dragging, connector-based re-parenting, add/delete and auto-layout
+• Interactive checklists with per-item toggles, direct edits and add/delete
+• Any block can open in a secondary window and syncs live to the canvas, Markdown and preview
+• Draggable splitters for canvas, source/preview and inspector
+• Compact mode keeps just the canvas and block library
+• One-click copy for all Markdown or a code block
+
+FOUR-LANGUAGE UI
+Simplified Chinese, Traditional Chinese, English and Spanish. Change it in Settings & privacy > Language; the app restarts and remembers the choice. The full privacy policy is also available in four languages.
+
+LOCAL-FIRST PRIVACY
+• No account
+• No telemetry, ads or analytics SDK
+• Canvas content is not uploaded
+• Clipboard writes only when you click copy
+• WebView2 requests remote resources only for images or links you add
+• Privacy policy: https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html
+
+SYSTEM REQUIREMENTS
+• Windows 10 version 1809 (build 17763) or later / Windows 11
+• x64 processor
+• Microsoft Edge WebView2 Runtime
+• 8 GB RAM recommended
+• About 300 MB free disk space
+
+Made by independent developer Maoge Dev.

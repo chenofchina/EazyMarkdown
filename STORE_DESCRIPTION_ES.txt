@@ -1,0 +1,42 @@
+EazyMarkdown es un editor de Markdown por tarjetas para Windows que prioriza el procesamiento local. Convierte la escritura en una tarea de organizar tarjetas: arrastra bloques de texto, iconos, mapas mentales, código, listas y separadores al lienzo, cambia su posición y tamaño de fuente, y la app transforma el diseño en Markdown limpio mientras muestra una vista previa en vivo con WebView2.
+
+Úsalo para notas, planes de producto, esquemas de artículos, material didáctico, ideas y una base de conocimiento ligera. El contenido del lienzo permanece en la memoria local; no hay cuenta, telemetría ni subida a la nube.
+
+【DEL DISEÑO AL MARKDOWN】
+• El texto de 28 px o más se convierte en H1
+• El texto de 22–27 px se convierte en H2
+• El texto con más de 40 px de sangría se convierte en cita
+• Los bloques de icono se convierten en citas con icono y descripción
+• Los mapas mentales se convierten en listas anidadas y se muestran como árbol
+• Los bloques de código se convierten en código delimitado con lenguaje
+• Las listas se convierten en listas de tareas de GitHub
+• Los separadores generan ---
+
+【MÁS QUE UN CUADRO DE TEXTO】
+• Seis tipos de bloque: texto, icono, mapa mental, código, lista y separador
+• Edición de árbol de mapas mentales con arrastre de nodos, reconexión de conectores, añadir/eliminar y disposición automática
+• Listas interactivas con marca por elemento, edición directa y añadir/eliminar
+• Cualquier bloque puede abrirse en una ventana secundaria y se sincroniza en vivo con el lienzo, el Markdown y la vista previa
+• Paneles divisores arrastrables para lienzo, código/vista previa e inspector
+• El modo compacto conserva solo el lienzo y la biblioteca de bloques
+• Copia con un clic de todo el Markdown o de un bloque de código
+
+【INTERFAZ EN CUATRO IDIOMAS】
+Chino simplificado, chino tradicional, inglés y español. Cámbialo en Ajustes y privacidad > Idioma; la app se reinicia y recuerda la elección. La política de privacidad completa también está disponible en cuatro idiomas.
+
+【PRIVACIDAD LOCAL】
+• Sin cuenta
+• Sin telemetría, anuncios ni SDK de análisis
+• El contenido del lienzo no se sube
+• El portapapeles solo se escribe cuando pulsas copiar
+• WebView2 solicita recursos remotos solo para imágenes o enlaces que añadas
+• Política de privacidad: https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html
+
+【REQUISITOS DEL SISTEMA】
+• Windows 10 versión 1809 (build 17763) o posterior / Windows 11
+• Procesador x64
+• Microsoft Edge WebView2 Runtime
+• 8 GB de RAM recomendados
+• Unos 300 MB de espacio libre
+
+Creado por el desarrollador independiente Maoge Dev.
