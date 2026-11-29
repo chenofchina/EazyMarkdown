@@ -3,6 +3,10 @@
 EazyMarkdown 是一个 **WinUI 3 / Windows App SDK** 的卡片式 Markdown 可视化编辑器原型。  
 开发者：**Maoge Dev**。
 
+- GitHub：<https://github.com/chenofchina/EazyMarkdown>
+- Release：<https://github.com/chenofchina/EazyMarkdown/releases/tag/v1.0.0>
+- 多语言隐私政策：<https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html>
+
 把文字、图标、思维导图、代码、清单和分割线放到画布上，拖动位置、调整字号和层级，应用会实时生成 Markdown，并用 Markdig + WebView2 渲染网页预览。
 
 ---
@@ -258,8 +262,8 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 | 应用类型 | **EXE** |
 | 安装参数 | `/S` |
 | 语言 | **简体中文、繁體中文、English、Español**（4 种，不要选 7 种） |
-| 包 URL | `https://你的域名/eazymarkdown/1.0.0/EazyMarkdown-1.0.0-win-x64.exe` |
-| 安装程序处理文档 URL | `https://你的域名/eazymarkdown/installer-return-codes` |
+| 包 URL | `https://github.com/chenofchina/EazyMarkdown/releases/download/v1.0.0/EazyMarkdown-1.0.0-win-x64.exe` |
+| 安装程序处理文档 URL | `https://github.com/chenofchina/EazyMarkdown/blob/main/README.md` |
 
 静默安装返回码：
 
@@ -275,7 +279,8 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 | 安装成功 | `0` |
 | 其他安装失败 | `1` |
 
-商店包 URL 必须是你自己上传到 HTTPS 的版本化地址；本地 `dist\EazyMarkdown-1.0.0-win-x64.exe` 上传后替换上面的示例域名。
+商店包 URL 已上传到 GitHub Release：`https://github.com/chenofchina/EazyMarkdown/releases/download/v1.0.0/EazyMarkdown-1.0.0-win-x64.exe`。  
+隐私政策 Pages 地址：`https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html`。
 
 ---
 
