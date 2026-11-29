@@ -270,7 +270,7 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 | 场景 | 返回值 |
 | --- | --- |
 | 用户取消 | `1223` |
-| 应用已存在 | `0`（复用/覆盖） |
+| 应用已存在 | `1638`（ERROR_PRODUCT_VERSION） |
 | 安装进行中 | `1618` |
 | 磁盘空间已满 | `112` |
 | 需要重启 | `3010` |
@@ -281,6 +281,8 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 
 商店包 URL 已上传到 GitHub Release：`https://github.com/chenofchina/EazyMarkdown/releases/download/v1.0.0/EazyMarkdown-1.0.0-win-x64.exe`。  
 隐私政策 Pages 地址：`https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html`。
+
+> 返回码必须在整个表单内唯一：`0` 只表示安装成功；`1638` 只表示应用/版本已存在。不要把“应用已存在”也填成 `0`。
 
 ---
 
