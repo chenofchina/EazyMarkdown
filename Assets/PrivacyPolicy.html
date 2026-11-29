@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="EazyMarkdown privacy policy in Simplified Chinese, Traditional Chinese, English and Spanish." />
+  <title>EazyMarkdown 隐私政策</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --panel: rgba(255, 255, 255, 0.82);
+      --panel-solid: #ffffff;
+      --ink: #1b1d22;
+      --muted: #5f6673;
+      --faint: #8b93a3;
+      --line: rgba(17, 24, 39, 0.10);
+      --accent: #4f46e5;
+      --accent-2: #0ea5e9;
+      --accent-soft: rgba(79, 70, 229, 0.10);
+      --shadow: 0 24px 70px rgba(30, 34, 60, 0.12);
+      --radius: 22px;
+      --max: 960px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d12;
+        --panel: rgba(20, 23, 31, 0.84);
+        --panel-solid: #151922;
+        --ink: #f1f4fa;
+        --muted: #a7afbe;
+        --faint: #7e8798;
+        --line: rgba(255, 255, 255, 0.10);
+        --accent: #8b8cf8;
+        --accent-2: #38bdf8;
+        --accent-soft: rgba(139, 140, 248, 0.14);
+        --shadow: 0 28px 80px rgba(0, 0, 0, 0.38);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background: var(--bg);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(900px 520px at 8% -8%, rgba(79, 70, 229, 0.18), transparent 62%),
+        radial-gradient(760px 460px at 100% 0%, rgba(14, 165, 233, 0.14), transparent 60%),
+        linear-gradient(180deg, transparent, var(--bg) 52%);
+      font-family: "Segoe UI Variable Text", "Segoe UI", "Microsoft YaHei UI",
+        "Microsoft JhengHei UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+        Arial, sans-serif;
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--accent-2); }
+
+    .shell {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+      padding: 34px 0 56px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo {
+      display: grid;
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      place-items: center;
+      color: #fff;
+      background: linear-gradient(135deg, #6366f1, #4f46e5 55%, #0ea5e9);
+      border-radius: 14px;
+      box-shadow: 0 10px 26px rgba(79, 70, 229, 0.30);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      line-height: 1.25;
+    }
+
+    .brand-text strong {
+      font-size: 17px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-text span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .language-box {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 10px 7px 12px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 8px 26px rgba(30, 34, 60, 0.06);
+    }
+
+    .language-box svg {
+      flex: 0 0 auto;
+      color: var(--muted);
+    }
+
+    .language-box label {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    select {
+      max-width: 150px;
+      padding: 4px 26px 4px 6px;
+      color: var(--ink);
+      background: transparent;
+      border: 0;
+      outline: 0;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    select option {
+      color: #111827;
+      background: #ffffff;
+    }
+
+    .sheet {
+      overflow: hidden;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+    }
+
+    .sheet::before {
+      display: block;
+      height: 4px;
+      background: linear-gradient(90deg, #6366f1, #0ea5e9 55%, #22d3ee);
+      content: "";
+    }
+
+    .doc {
+      padding: clamp(24px, 5vw, 54px) clamp(22px, 5.2vw, 62px) clamp(30px, 5vw, 64px);
+    }
+
+    .doc[hidden] { display: none !important; }
+
+    .doc-head { margin-bottom: 26px; }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 46px);
+      font-weight: 720;
+      line-height: 1.14;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin: 14px 0 0;
+      color: var(--faint);
+      font-size: 12px;
+    }
+
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta span + span::before {
+      width: 3px;
+      height: 3px;
+      margin-right: 5px;
+      background: var(--faint);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .lead {
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 15.5px;
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      margin: 26px 0 30px;
+      padding: 16px 18px;
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+      border-radius: 14px;
+    }
+
+    .summary-icon {
+      display: grid;
+      width: 28px;
+      height: 28px;
+      margin-top: 2px;
+      place-items: center;
+      color: #fff;
+      background: var(--accent);
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .summary p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    section {
+      padding-top: 6px;
+      scroll-margin-top: 18px;
+    }
+
+    section + section {
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 680;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+    }
+
+    h2 .num {
+      flex: 0 0 auto;
+      color: var(--accent);
+      font-family: "Cascadia Code", Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    p { margin: 0 0 10px; }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      margin: 6px 0 10px;
+      padding-left: 22px;
+    }
+
+    li { margin: 4px 0; }
+
+    li::marker { color: var(--accent); }
+
+    strong { font-weight: 680; }
+
+    code {
+      padding: 1px 6px;
+      color: var(--ink);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      font-family: "Cascadia Code", "Cascadia Mono", Consolas, monospace;
+      font-size: 0.88em;
+    }
+
+    .note {
+      margin-top: 28px;
+      padding: 14px 16px;
+      color: var(--muted);
+      background: color-mix(in srgb, var(--panel-solid) 66%, transparent);
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      font-size: 12.5px;
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px;
+      align-items: center;
+      margin-top: 10px;
+      padding: 16px 18px;
+      background: color-mix(in srgb, var(--panel-solid) 62%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .contact-card strong {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 15px;
+    }
+
+    .contact-card span {
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+
+    .contact-badge {
+      padding: 6px 10px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 18px;
+      color: var(--faint);
+      font-size: 11.5px;
+    }
+
+    footer a { color: var(--faint); }
+
+    .print-btn {
+      padding: 6px 10px;
+      color: var(--muted);
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font: inherit;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      color: var(--ink);
+      border-color: color-mix(in srgb, var(--accent) 40%, var(--line));
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    @media (max-width: 640px) {
+      .shell { width: min(calc(100% - 20px), var(--max)); padding-top: 18px; }
+      .topbar { align-items: flex-start; }
+      .language-box label { display: none; }
+      .language-box { padding: 6px 8px; }
+      select { max-width: 128px; }
+      .doc { padding: 24px 20px 34px; }
+      .summary { grid-template-columns: 1fr; gap: 8px; }
+      .summary-icon { display: none; }
+      .contact-card { grid-template-columns: 1fr; }
+      .contact-badge { justify-self: start; }
+      .meta span + span::before { display: none; }
+    }
+
+    @media print {
+      :root {
+        --bg: #fff;
+        --panel: #fff;
+        --ink: #111;
+        --muted: #444;
+        --faint: #666;
+        --line: #ddd;
+        --shadow: none;
+      }
+      body { background: #fff; }
+      .shell { width: 100%; padding: 0; }
+      .topbar, footer, .print-btn { display: none !important; }
+      .sheet { border: 0; box-shadow: none; }
+      .doc { padding: 0; }
+      .doc[hidden] { display: none !important; }
+      section { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="25" height="25" viewBox="0 0 24 24" fill="none">
+            <path d="M7 4H9V9H14V11H9V20H7V11H2V9H7V4Z" fill="currentColor" />
+            <circle cx="19" cy="7" r="3" fill="#22D3EE" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <strong>EazyMarkdown</strong>
+          <span id="brand-subtitle">隐私政策 · Privacy Policy</span>
+        </div>
+      </div>
+
+      <div class="language-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7" />
+          <path d="M3.5 12H20.5M12 3C14.2 5.4 15.3 8.3 15.3 12C15.3 15.7 14.2 18.6 12 21C9.8 18.6 8.7 15.7 8.7 12C8.7 8.3 9.8 5.4 12 3Z" stroke="currentColor" stroke-width="1.7" />
+        </svg>
+        <label for="language-select">Language</label>
+        <select id="language-select" aria-label="Select privacy policy language">
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="sheet">
+      <!-- 简体中文 -->
+      <article class="doc" data-lang="zh-Hans" lang="zh-CN">
+        <header class="doc-head">
+          <p class="eyebrow">EazyMarkdown · Privacy Policy</p>
+          <h1>EazyMarkdown 隐私政策</h1>
+          <p class="meta">
+            <span>生效日期：2026 年 11 月 29 日</span>
+            <span>版本 1.0.0</span>
+            <span>开发者：Maoge Dev</span>
+          </p>
+          <p class="lead">本政策说明 EazyMarkdown Windows 桌面版如何处理你在使用本应用时产生的信息。EazyMarkdown 是一款本地优先的卡片式 Markdown 编辑器。</p>
+        </header>
+
+        <div class="summary">
+          <div class="summary-icon" aria-hidden="true">✓</div>
+          <p><strong>一句话版本：</strong>你的画布内容只在设备本地处理；应用不要求账号、不接入遥测、不出售或共享数据。</p>
+        </div>
+
+        <section>
+          <h2><span class="num">01</span>适用范围</h2>
+          <p>本政策适用于 EazyMarkdown 1.0.0 的 Windows 桌面版本，包括普通文件夹版和单文件自解压版。单文件版首次启动时会把运行所需文件解压到 <code>%LOCALAPPDATA%\EazyMarkdown\app-1.0.0</code>，该过程仅涉及本地文件，不会上传画布内容。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">02</span>本地优先的数据处理</h2>
+          <p>画布中的文字、图标、思维导图、代码、清单及其他块内容只在当前应用会话的内存中处理。Markdown 生成、Markdig 解析和 WebView2 预览都在本地完成，不会把画布内容发送到任何服务器。</p>
+          <p>本应用没有账号体系，不要求登录，也不建立用户画像。关闭应用后，当前画布内容随会话释放；本原型默认不持久化画布。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">03</span>我们不收集的信息</h2>
+          <p>我们不收集、不出售、不共享以下信息：</p>
+          <ul>
+            <li>姓名、手机号、邮箱、住址、身份证件等身份信息；</li>
+            <li>通讯录、短信、通话记录或精确位置；</li>
+            <li>设备唯一标识、广告标识、使用时长、点击埋点或崩溃遥测；</li>
+            <li>画布内容、Markdown 文本、代码片段或思维导图结构；</li>
+            <li>剪贴板历史、输入法输入内容或本地文件内容。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">04</span>本地存储与开机自启动</h2>
+          <p>本应用默认不保存画布。开机自启动设置优先写入当前用户注册表 <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</code>，值名为 <code>EazyMarkdown</code>；如果系统策略拒绝注册表写入，则回退为“启动”文件夹中的 <code>EazyMarkdown.lnk</code> 快捷方式。该设置只包含应用可执行文件路径。</p>
+          <p>关闭开机自启动时，应用会删除对应的注册表值和启动快捷方式。上述设置不会离开你的设备。单文件版解压出的运行文件也仅保存在本地用户目录中。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">05</span>剪贴板</h2>
+          <p>只有当你主动点击“一键复制”时，应用才会把对应的 Markdown 或代码写入 Windows 剪贴板。应用不会读取、记录、监控或上传剪贴板历史。剪贴板内容由 Windows 和你设备上的其他应用共同管理。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">06</span>WebView2 与网络访问</h2>
+          <p>实时预览使用 Microsoft Edge WebView2 在本地渲染 HTML。应用默认关闭 WebView2 的脚本执行，禁用 Markdig 的原始 HTML，并给预览页面设置内容安全策略，以降低注入风险。</p>
+          <p>如果你在 Markdown 中插入远程图片、链接或其他外部资源，WebView2 可能为渲染需要请求对应地址。此时目标网站可能接收到你的 IP 地址、浏览器标识和请求时间。是否插入这类内容由你决定。应用本身不接入分析 SDK、广告 SDK 或远程配置服务。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">07</span>第三方组件</h2>
+          <p>本应用使用 Markdig（Markdown 转 HTML）、Microsoft Edge WebView2（本地预览）和 Windows App SDK / WinUI 3（桌面界面）等组件。这些组件的独立隐私实践以其官方说明为准。Maoge Dev 没有在这些组件中配置遥测或广告功能。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">08</span>儿童隐私</h2>
+          <p>本应用不面向儿童单独收集任何个人信息，也不提供社交、上传、公开分享或用户间通信功能。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">09</span>数据安全与保留</h2>
+          <p>本应用遵循本地处理、最小权限和按需写入的原则。画布内容不会离开设备，因此不存在由本应用运营的云端数据副本。开机自启动设置会一直保留，直到你关闭该设置、删除启动快捷方式或卸载应用。</p>
+          <p>请自行保护设备登录凭据和本地文件安全。任何本地软件都无法承诺绝对安全，但本应用会尽量减少数据接触面。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">10</span>你的选择</h2>
+          <ul>
+            <li>不添加任何内容，或随时关闭应用；</li>
+            <li>关闭开机自启动，或通过 Windows 任务管理器停用启动项；</li>
+            <li>不触发复制操作，避免将内容写入剪贴板；</li>
+            <li>不插入远程图片或外链；</li>
+            <li>通过 Windows 卸载入口移除应用及其本地文件。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">11</span>政策更新</h2>
+          <p>当功能、数据实践或法律要求发生变化时，本政策可能更新。更新后的文本会随应用版本发布，并在本页标注新的生效日期。重大变化会通过应用内提示或发布说明告知。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">12</span>联系开发者</h2>
+          <div class="contact-card">
+            <div>
+              <strong>Maoge Dev</strong>
+              <span>EazyMarkdown 独立开发者 · 本政策适用于 EazyMarkdown 1.0.0</span>
+            </div>
+            <div class="contact-badge">Developer</div>
+          </div>
+          <p style="margin-top: 12px;">如对本政策或数据处理方式有疑问，请通过 EazyMarkdown 的发布页面联系开发者。</p>
+        </section>
+
+        <p class="note">本页面为离线 HTML 文件，不依赖外部字体、脚本、统计工具或网络资源。你可以直接保存、打印或随应用一起分发。</p>
+      </article>
+
+      <!-- 繁體中文 -->
+      <article class="doc" data-lang="zh-Hant" lang="zh-Hant" hidden>
+        <header class="doc-head">
+          <p class="eyebrow">EazyMarkdown · Privacy Policy</p>
+          <h1>EazyMarkdown 隱私權政策</h1>
+          <p class="meta">
+            <span>生效日期：2026 年 11 月 29 日</span>
+            <span>版本 1.0.0</span>
+            <span>開發者：Maoge Dev</span>
+          </p>
+          <p class="lead">本政策說明 EazyMarkdown Windows 桌面版如何處理你在使用本應用程式時產生的資訊。EazyMarkdown 是一款以本機優先的卡片式 Markdown 編輯器。</p>
+        </header>
+
+        <div class="summary">
+          <div class="summary-icon" aria-hidden="true">✓</div>
+          <p><strong>一句話版本：</strong>你的畫布內容只在裝置本機處理；應用程式不要求帳號、不接入遙測、不出售或分享資料。</p>
+        </div>
+
+        <section>
+          <h2><span class="num">01</span>適用範圍</h2>
+          <p>本政策適用於 EazyMarkdown 1.0.0 的 Windows 桌面版本，包括一般資料夾版與單一檔案自解壓版。單一檔案版首次啟動時會把執行所需檔案解壓到 <code>%LOCALAPPDATA%\EazyMarkdown\app-1.0.0</code>，此過程僅涉及本機檔案，不會上傳畫布內容。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">02</span>本機優先的資料處理</h2>
+          <p>畫布中的文字、圖示、思維導圖、程式碼、清單及其他區塊內容只在目前應用程式工作階段的記憶體中處理。Markdown 產生、Markdig 解析與 WebView2 預覽都在本機完成，不會把畫布內容傳送到任何伺服器。</p>
+          <p>本應用程式沒有帳號系統，不要求登入，也不建立使用者輪廓。關閉應用程式後，目前畫布內容會隨工作階段釋放；本原型預設不保存畫布。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">03</span>我們不收集的資訊</h2>
+          <p>我們不收集、不出售、不分享以下資訊：</p>
+          <ul>
+            <li>姓名、手機號碼、電子郵件、地址、身分證件等身分資訊；</li>
+            <li>通訊錄、簡訊、通話紀錄或精確位置；</li>
+            <li>裝置唯一識別碼、廣告識別碼、使用時間、點擊追蹤或當機遙測；</li>
+            <li>畫布內容、Markdown 文字、程式碼片段或思維導圖結構；</li>
+            <li>剪貼簿歷史、輸入法輸入內容或本機檔案內容。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">04</span>本機儲存與開機自動啟動</h2>
+          <p>本應用程式預設不保存畫布。開機自動啟動設定優先寫入目前使用者登錄檔 <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</code>，值名稱為 <code>EazyMarkdown</code>；如果系統原則拒絕登錄檔寫入，則改為在「啟動」資料夾建立 <code>EazyMarkdown.lnk</code> 捷徑。此設定只包含應用程式執行檔路徑。</p>
+          <p>關閉開機自動啟動時，應用程式會刪除對應的登錄檔值與啟動捷徑。上述設定不會離開你的裝置。單一檔案版解壓出的執行檔案也只保存在本機使用者目錄中。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">05</span>剪貼簿</h2>
+          <p>只有當你主動點擊「一鍵複製」時，應用程式才會把對應的 Markdown 或程式碼寫入 Windows 剪貼簿。應用程式不會讀取、記錄、監控或上傳剪貼簿歷史。剪貼簿內容由 Windows 和你裝置上的其他應用程式共同管理。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">06</span>WebView2 與網路存取</h2>
+          <p>即時預覽使用 Microsoft Edge WebView2 在本機轉譯 HTML。應用程式預設關閉 WebView2 的指令碼執行，停用 Markdig 的原始 HTML，並為預覽頁面設定內容安全原則，以降低注入風險。</p>
+          <p>如果你在 Markdown 中插入遠端圖片、連結或其他外部資源，WebView2 可能為了轉譯而要求對應位址。此時目標網站可能接收到你的 IP 位址、瀏覽器識別碼與請求時間。是否插入這類內容由你決定。應用程式本身不接入分析 SDK、廣告 SDK 或遠端設定服務。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">07</span>第三方元件</h2>
+          <p>本應用程式使用 Markdig（Markdown 轉 HTML）、Microsoft Edge WebView2（本機預覽）與 Windows App SDK / WinUI 3（桌面介面）等元件。這些元件的獨立隱私實務以其官方說明為準。Maoge Dev 沒有在這些元件中設定遙測或廣告功能。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">08</span>兒童隱私</h2>
+          <p>本應用程式不針對兒童單獨收集任何個人資訊，也不提供社交、上傳、公開分享或使用者間通訊功能。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">09</span>資料安全與保留</h2>
+          <p>本應用程式遵循本機處理、最小權限與按需寫入的原則。畫布內容不會離開裝置，因此不存在由本應用程式營運的雲端資料副本。開機自動啟動設定會一直保留，直到你關閉該設定、刪除啟動捷徑或解除安裝應用程式。</p>
+          <p>請自行保護裝置登入憑證與本機檔案安全。任何本機軟體都無法承諾絕對安全，但本應用程式會盡量減少資料接觸面。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">10</span>你的選擇</h2>
+          <ul>
+            <li>不新增任何內容，或隨時關閉應用程式；</li>
+            <li>關閉開機自動啟動，或透過 Windows 工作管理員停用啟動項目；</li>
+            <li>不觸發複製操作，避免將內容寫入剪貼簿；</li>
+            <li>不插入遠端圖片或外部連結；</li>
+            <li>透過 Windows 解除安裝入口移除應用程式及其本機檔案。</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">11</span>政策更新</h2>
+          <p>當功能、資料實務或法律要求發生變化時，本政策可能更新。更新後的文字會隨應用程式版本發布，並在本頁標示新的生效日期。重大變化會透過應用程式內提示或版本說明告知。</p>
+        </section>
+
+        <section>
+          <h2><span class="num">12</span>聯絡開發者</h2>
+          <div class="contact-card">
+            <div>
+              <strong>Maoge Dev</strong>
+              <span>EazyMarkdown 獨立開發者 · 本政策適用於 EazyMarkdown 1.0.0</span>
+            </div>
+            <div class="contact-badge">Developer</div>
+          </div>
+          <p style="margin-top: 12px;">如對本政策或資料處理方式有疑問，請透過 EazyMarkdown 的發布頁面聯絡開發者。</p>
+        </section>
+
+        <p class="note">本頁面為離線 HTML 檔案，不依賴外部字型、指令碼、統計工具或網路資源。你可以直接保存、列印或隨應用程式一起散布。</p>
+      </article>
+
+      <!-- English -->
+      <article class="doc" data-lang="en" lang="en" hidden>
+        <header class="doc-head">
+          <p class="eyebrow">EazyMarkdown · Privacy Policy</p>
+          <h1>EazyMarkdown Privacy Policy</h1>
+          <p class="meta">
+            <span>Effective: November 29, 2026</span>
+            <span>Version 1.0.0</span>
+            <span>Developer: Maoge Dev</span>
+          </p>
+          <p class="lead">This policy explains how the Windows desktop edition of EazyMarkdown handles information when you use the app. EazyMarkdown is a local-first, card-based Markdown editor.</p>
+        </header>
+
+        <div class="summary">
+          <div class="summary-icon" aria-hidden="true">✓</div>
+          <p><strong>In one sentence:</strong> your canvas stays on your device. The app requires no account, includes no telemetry, and does not sell or share data.</p>
+        </div>
+
+        <section>
+          <h2><span class="num">01</span>Scope</h2>
+          <p>This policy applies to EazyMarkdown 1.0.0 for Windows, including the portable folder edition and the single-file self-extracting edition. On first launch, the single-file edition extracts its runtime files to <code>%LOCALAPPDATA%\EazyMarkdown\app-1.0.0</code>. That process operates on local files only and does not upload canvas content.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">02</span>Local-first processing</h2>
+          <p>Text, icons, mind maps, code, checklists and other blocks on the canvas are processed in memory for the current app session only. Markdown generation, Markdig parsing and WebView2 preview run locally. Canvas content is not sent to any server.</p>
+          <p>EazyMarkdown has no account system, requires no sign-in and does not build user profiles. When you close the app, the current canvas is released with the session. This prototype does not persist canvas content by default.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">03</span>Information we do not collect</h2>
+          <p>We do not collect, sell or share:</p>
+          <ul>
+            <li>Identity information such as your name, phone number, email address, postal address or government ID;</li>
+            <li>Contacts, text messages, call logs or precise location;</li>
+            <li>Device identifiers, advertising identifiers, usage duration, click tracking or crash telemetry;</li>
+            <li>Canvas content, Markdown text, code snippets or mind map structures;</li>
+            <li>Clipboard history, keyboard input or local file contents.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">04</span>Local storage and startup</h2>
+          <p>The app does not save the canvas by default. The “Start with Windows” setting is written first to the current-user registry key <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</code> under the value name <code>EazyMarkdown</code>. If system policy blocks registry writes, the app falls back to a <code>EazyMarkdown.lnk</code> shortcut in the Startup folder. This setting contains only the path to the app executable.</p>
+          <p>When you turn off startup, the app removes the registry value and the Startup shortcut. These settings stay on your device. Runtime files extracted by the single-file edition are also kept only in your local user directory.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">05</span>Clipboard</h2>
+          <p>The app writes to the Windows clipboard only when you explicitly choose “Copy”. It does not read, record, monitor or upload clipboard history. Clipboard contents are managed jointly by Windows and other apps on your device.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">06</span>WebView2 and network access</h2>
+          <p>Live preview uses Microsoft Edge WebView2 to render HTML locally. Script execution in WebView2 is disabled by default, Markdig raw HTML is disabled, and a Content Security Policy is applied to the preview page to reduce injection risk.</p>
+          <p>If you insert remote images, links or other external resources into Markdown, WebView2 may request those addresses in order to render them. The destination site may then receive your IP address, browser identifier and request time. You decide whether to include such content. The app itself does not use analytics SDKs, advertising SDKs or remote configuration services.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">07</span>Third-party components</h2>
+          <p>The app uses Markdig (Markdown to HTML), Microsoft Edge WebView2 (local preview) and Windows App SDK / WinUI 3 (desktop UI). Each component’s independent privacy practices are governed by its own documentation. Maoge Dev has not configured telemetry or advertising in these components.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">08</span>Children’s privacy</h2>
+          <p>The app does not knowingly collect personal information from children, and it provides no social, upload, public-sharing or user-to-user communication features.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">09</span>Security and retention</h2>
+          <p>The app follows local processing, least privilege and write-on-demand principles. Canvas content does not leave your device, so there is no cloud copy operated by the app. The startup setting remains until you disable it, delete the Startup shortcut or uninstall the app.</p>
+          <p>Please protect your device sign-in credentials and local files. No local software can promise absolute security, but the app is designed to minimize its data footprint.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">10</span>Your choices</h2>
+          <ul>
+            <li>Add no content, or close the app at any time;</li>
+            <li>Disable startup, or turn off the startup entry in Windows Task Manager;</li>
+            <li>Avoid copying content if you do not want it written to the clipboard;</li>
+            <li>Avoid inserting remote images or external links;</li>
+            <li>Remove the app and its local files through Windows uninstall.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">11</span>Policy updates</h2>
+          <p>This policy may be updated when features, data practices or legal requirements change. Updated text will be released with the app and will show a new effective date on this page. Material changes will be communicated through an in-app notice or release notes.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">12</span>Contact</h2>
+          <div class="contact-card">
+            <div>
+              <strong>Maoge Dev</strong>
+              <span>Independent developer of EazyMarkdown · This policy applies to EazyMarkdown 1.0.0</span>
+            </div>
+            <div class="contact-badge">Developer</div>
+          </div>
+          <p style="margin-top: 12px;">For questions about this policy or data handling, contact the developer through the EazyMarkdown release page.</p>
+        </section>
+
+        <p class="note">This page is an offline HTML file. It does not depend on external fonts, scripts, analytics or network resources. You may save, print or distribute it with the app.</p>
+      </article>
+
+      <!-- Español -->
+      <article class="doc" data-lang="es" lang="es" hidden>
+        <header class="doc-head">
+          <p class="eyebrow">EazyMarkdown · Política de privacidad</p>
+          <h1>Política de privacidad de EazyMarkdown</h1>
+          <p class="meta">
+            <span>Fecha de entrada en vigor: 29 de noviembre de 2026</span>
+            <span>Versión 1.0.0</span>
+            <span>Desarrollador: Maoge Dev</span>
+          </p>
+          <p class="lead">Esta política explica cómo la edición de escritorio para Windows de EazyMarkdown trata la información cuando utilizas la aplicación. EazyMarkdown es un editor de Markdown por tarjetas que prioriza el procesamiento local.</p>
+        </header>
+
+        <div class="summary">
+          <div class="summary-icon" aria-hidden="true">✓</div>
+          <p><strong>En una frase:</strong> tu lienzo permanece en tu dispositivo. La aplicación no requiere cuenta, no incluye telemetría y no vende ni comparte datos.</p>
+        </div>
+
+        <section>
+          <h2><span class="num">01</span>Alcance</h2>
+          <p>Esta política se aplica a EazyMarkdown 1.0.0 para Windows, incluida la edición portátil en carpeta y la edición de archivo único autoextraíble. En el primer inicio, la edición de archivo único extrae sus archivos de ejecución en <code>%LOCALAPPDATA%\EazyMarkdown\app-1.0.0</code>. Ese proceso solo afecta a archivos locales y no sube el contenido del lienzo.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">02</span>Procesamiento local</h2>
+          <p>El texto, los iconos, los mapas mentales, el código, las listas y otros bloques del lienzo se procesan en memoria únicamente durante la sesión actual. La generación de Markdown, el análisis con Markdig y la vista previa con WebView2 se ejecutan localmente. El contenido del lienzo no se envía a ningún servidor.</p>
+          <p>EazyMarkdown no tiene sistema de cuentas, no exige iniciar sesión y no crea perfiles de usuario. Al cerrar la aplicación, el lienzo actual se libera con la sesión. Este prototipo no guarda el contenido del lienzo de forma predeterminada.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">03</span>Información que no recopilamos</h2>
+          <p>No recopilamos, vendemos ni compartimos:</p>
+          <ul>
+            <li>Datos de identidad como nombre, teléfono, correo electrónico, dirección postal o documento oficial;</li>
+            <li>Contactos, mensajes de texto, historial de llamadas o ubicación precisa;</li>
+            <li>Identificadores del dispositivo, identificadores publicitarios, tiempo de uso, seguimiento de clics o telemetría de fallos;</li>
+            <li>Contenido del lienzo, texto Markdown, fragmentos de código o estructuras de mapas mentales;</li>
+            <li>Historial del portapapeles, entrada del teclado o contenido de archivos locales.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">04</span>Almacenamiento local e inicio automático</h2>
+          <p>La aplicación no guarda el lienzo de forma predeterminada. El ajuste «Iniciar con Windows» se escribe primero en la clave del Registro del usuario actual <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</code>, con el nombre de valor <code>EazyMarkdown</code>. Si una directiva del sistema bloquea la escritura en el Registro, la aplicación crea un acceso directo <code>EazyMarkdown.lnk</code> en la carpeta Inicio. Este ajuste contiene únicamente la ruta del ejecutable.</p>
+          <p>Al desactivar el inicio automático, la aplicación elimina el valor del Registro y el acceso directo de Inicio. Estos ajustes permanecen en tu dispositivo. Los archivos de ejecución extraídos por la edición de archivo único también se guardan solo en tu directorio de usuario local.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">05</span>Portapapeles</h2>
+          <p>La aplicación escribe en el portapapeles de Windows solo cuando eliges explícitamente «Copiar». No lee, registra, supervisa ni sube el historial del portapapeles. Windows y las demás aplicaciones del dispositivo gestionan conjuntamente el contenido del portapapeles.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">06</span>WebView2 y acceso a la red</h2>
+          <p>La vista previa en vivo utiliza Microsoft Edge WebView2 para representar HTML localmente. La ejecución de scripts de WebView2 está desactivada de forma predeterminada, el HTML sin procesar de Markdig está deshabilitado y se aplica una Política de seguridad de contenido a la página de vista previa para reducir el riesgo de inyección.</p>
+          <p>Si insertas imágenes remotas, enlaces u otros recursos externos en Markdown, WebView2 puede solicitar esas direcciones para representarlos. El sitio de destino podría recibir entonces tu dirección IP, el identificador del navegador y la hora de la solicitud. Tú decides si incluir ese contenido. La aplicación no utiliza SDK de analítica, SDK publicitarios ni servicios de configuración remota.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">07</span>Componentes de terceros</h2>
+          <p>La aplicación utiliza Markdig (conversión de Markdown a HTML), Microsoft Edge WebView2 (vista previa local) y Windows App SDK / WinUI 3 (interfaz de escritorio). Las prácticas de privacidad independientes de cada componente se rigen por su propia documentación. Maoge Dev no ha configurado telemetría ni publicidad en estos componentes.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">08</span>Privacidad de los menores</h2>
+          <p>La aplicación no recopila a sabiendas información personal de menores y no ofrece funciones sociales, de carga, de publicación pública ni de comunicación entre usuarios.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">09</span>Seguridad y conservación</h2>
+          <p>La aplicación sigue los principios de procesamiento local, privilegio mínimo y escritura a demanda. El contenido del lienzo no sale del dispositivo, por lo que no existe una copia en la nube operada por la aplicación. El ajuste de inicio automático se conserva hasta que lo desactives, elimines el acceso directo de Inicio o desinstales la aplicación.</p>
+          <p>Protege tus credenciales de inicio de sesión y tus archivos locales. Ningún software local puede garantizar una seguridad absoluta, pero la aplicación está diseñada para minimizar su huella de datos.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">10</span>Tus opciones</h2>
+          <ul>
+            <li>No añadir contenido o cerrar la aplicación en cualquier momento;</li>
+            <li>Desactivar el inicio automático o deshabilitar la entrada de inicio en el Administrador de tareas de Windows;</li>
+            <li>Evitar copiar contenido si no quieres que se escriba en el portapapeles;</li>
+            <li>Evitar insertar imágenes remotas o enlaces externos;</li>
+            <li>Eliminar la aplicación y sus archivos locales mediante la desinstalación de Windows.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2><span class="num">11</span>Cambios en la política</h2>
+          <p>Esta política puede actualizarse cuando cambien las funciones, las prácticas de datos o los requisitos legales. El texto actualizado se publicará con la aplicación y mostrará una nueva fecha de entrada en vigor en esta página. Los cambios importantes se comunicarán mediante un aviso dentro de la aplicación o las notas de la versión.</p>
+        </section>
+
+        <section>
+          <h2><span class="num">12</span>Contacto</h2>
+          <div class="contact-card">
+            <div>
+              <strong>Maoge Dev</strong>
+              <span>Desarrollador independiente de EazyMarkdown · Esta política se aplica a EazyMarkdown 1.0.0</span>
+            </div>
+            <div class="contact-badge">Developer</div>
+          </div>
+          <p style="margin-top: 12px;">Si tienes preguntas sobre esta política o el tratamiento de datos, contacta con el desarrollador a través de la página de publicación de EazyMarkdown.</p>
+        </section>
+
+        <p class="note">Esta página es un archivo HTML sin conexión. No depende de fuentes, scripts, analítica ni recursos de red externos. Puedes guardarla, imprimirla o distribuirla junto con la aplicación.</p>
+      </article>
+    </main>
+
+    <footer>
+      <span>© 2026 Maoge Dev · EazyMarkdown 1.0.0</span>
+      <span>
+        <button class="print-btn" type="button" onclick="window.print()">Print / 打印 / 列印 / Imprimir</button>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const articles = Array.from(document.querySelectorAll('.doc[data-lang]'));
+      const select = document.getElementById('language-select');
+      const subtitle = document.getElementById('brand-subtitle');
+      const titles = {
+        'zh-Hans': 'EazyMarkdown 隐私政策',
+        'zh-Hant': 'EazyMarkdown 隱私權政策',
+        'en': 'EazyMarkdown Privacy Policy',
+        'es': 'Política de privacidad de EazyMarkdown'
+      };
+      const subtitles = {
+        'zh-Hans': '隐私政策 · Privacy Policy',
+        'zh-Hant': '隱私權政策 · Privacy Policy',
+        'en': 'Privacy Policy · EazyMarkdown',
+        'es': 'Política de privacidad · EazyMarkdown'
+      };
+      const htmlLangs = {
+        'zh-Hans': 'zh-CN',
+        'zh-Hant': 'zh-Hant',
+        'en': 'en',
+        'es': 'es'
+      };
+
+      function normalize(value) {
+        const v = String(value || '').toLowerCase();
+        if (v.startsWith('zh-hant') || v.startsWith('zh-tw') || v.startsWith('zh-hk')) return 'zh-Hant';
+        if (v.startsWith('zh')) return 'zh-Hans';
+        if (v.startsWith('es')) return 'es';
+        if (v.startsWith('en')) return 'en';
+        return '';
+      }
+
+      function applyLanguage(lang, persist) {
+        if (!titles[lang]) lang = 'zh-Hans';
+
+        articles.forEach(article => {
+          article.hidden = article.dataset.lang !== lang;
+        });
+
+        document.documentElement.lang = htmlLangs[lang];
+        document.title = titles[lang];
+        subtitle.textContent = subtitles[lang];
+        select.value = lang;
+
+        if (persist) {
+          try { localStorage.setItem('eazymarkdown.privacy.lang', lang); } catch {}
+        }
+
+        const url = new URL(window.location.href);
+        if (url.searchParams.get('lang') !== lang) {
+          url.searchParams.set('lang', lang);
+          history.replaceState(null, '', url.toString());
+        }
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      let initial = normalize(params.get('lang'));
+
+      if (!initial) {
+        try { initial = normalize(localStorage.getItem('eazymarkdown.privacy.lang')); } catch {}
+      }
+
+      if (!initial) initial = normalize(navigator.language) || 'zh-Hans';
+      applyLanguage(initial, false);
+
+      select.addEventListener('change', () => applyLanguage(select.value, true));
+    })();
+  </script>
+</body>
+</html>

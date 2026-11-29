@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+debug.log
+dist/
+launcher/bin/
+launcher/obj/
+launcher/payload-folder/
+launcher/payload.zip
