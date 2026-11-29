@@ -5,7 +5,7 @@ EazyMarkdown 是一个 **WinUI 3 / Windows App SDK** 的卡片式 Markdown 可�
 
 - GitHub：<https://github.com/chenofchina/EazyMarkdown>
 - Release：<https://github.com/chenofchina/EazyMarkdown/releases/tag/v1.0.0>  
-- 无重定向下载：<https://chenofchina.github.io/EazyMarkdown/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe>
+- 无重定向下载：<https://raw.githubusercontent.com/chenofchina/EazyMarkdown/adeac3c4cc189af1f2597d3e6696477690f56e59/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe>
 - 多语言隐私政策：<https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html>
 
 把文字、图标、思维导图、代码、清单和分割线放到画布上，拖动位置、调整字号和层级，应用会实时生成 Markdown，并用 Markdig + WebView2 渲染网页预览。
@@ -263,7 +263,7 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 | 应用类型 | **EXE** |
 | 安装参数 | `/S` |
 | 语言 | **简体中文、繁體中文、English、Español**（4 种，不要选 7 种） |
-| 包 URL | `https://chenofchina.github.io/EazyMarkdown/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe` |
+| 包 URL | `https://raw.githubusercontent.com/chenofchina/EazyMarkdown/adeac3c4cc189af1f2597d3e6696477690f56e59/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe` |
 | 安装程序处理文档 URL | `https://github.com/chenofchina/EazyMarkdown/blob/main/README.md` |
 
 静默安装返回码：
@@ -280,7 +280,7 @@ EazyMarkdown-1.0.0-win-x64.exe /S
 | 安装成功 | `0` |
 | 其他安装失败 | `1` |
 
-商店包 URL 已上传到 GitHub Pages 的版本化下载目录：`https://chenofchina.github.io/EazyMarkdown/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe`。  
+商店包 URL 使用 GitHub Raw 的固定 commit 直链（没有 302）：`https://raw.githubusercontent.com/chenofchina/EazyMarkdown/adeac3c4cc189af1f2597d3e6696477690f56e59/download/1.0.0/EazyMarkdown-1.0.0-win-x64.exe`。  
 隐私政策 Pages 地址：`https://chenofchina.github.io/EazyMarkdown/Assets/PrivacyPolicy.html`。
 
 > 返回码必须在整个表单内唯一：`0` 只表示安装成功；`1638` 只表示应用/版本已存在。不要把“应用已存在”也填成 `0`。
