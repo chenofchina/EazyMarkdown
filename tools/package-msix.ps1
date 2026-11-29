@@ -54,8 +54,10 @@ $uploadRoot = Join-Path $env:TEMP ("msixupload-" + [guid]::NewGuid().ToString("N
 New-Item -ItemType Directory -Force -Path $uploadRoot | Out-Null
 Copy-Item $Output $uploadRoot -Force
 $uploadPath = [IO.Path]::ChangeExtension($Output, ".msixupload")
-Remove-Item $uploadPath -Force -ErrorAction SilentlyContinue
-Compress-Archive -Path (Join-Path $uploadRoot "*") -DestinationPath $uploadPath -CompressionLevel Optimal
+$zipPath = [IO.Path]::ChangeExtension($Output, ".zip")
+Remove-Item $uploadPath, $zipPath -Force -ErrorAction SilentlyContinue
+Compress-Archive -Path (Join-Path $uploadRoot "*") -DestinationPath $zipPath -CompressionLevel Optimal
+Move-Item $zipPath $uploadPath -Force
 Remove-Item $uploadRoot -Recurse -Force -ErrorAction SilentlyContinue
 Write-Host "Store upload: $uploadPath"
 
