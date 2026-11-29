@@ -8,4 +8,6 @@ dist/
 launcher/bin/
 launcher/obj/
 launcher/payload-folder/
-launcher/payload.zip
+launcher/payload.zipmsix/layout/
+msix/publish/
+msix/*.msix
